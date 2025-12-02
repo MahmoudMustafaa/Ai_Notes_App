@@ -1,4 +1,4 @@
-import 'package:ai_notes_app/Features/splash/views/Splash_view.dart';
+import 'package:ai_notes_app/Features/splash/Presentation/views/Splash_view.dart';
 import 'package:ai_notes_app/constans.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';

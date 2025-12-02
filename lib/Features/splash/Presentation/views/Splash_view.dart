@@ -1,4 +1,4 @@
-import 'package:ai_notes_app/Features/splash/views/widgets/splash_view_body.dart';
+import 'package:ai_notes_app/Features/splash/Presentation/views/widgets/splash_view_body.dart';
 import 'package:flutter/material.dart';
 
 class SplashView extends StatelessWidget {
