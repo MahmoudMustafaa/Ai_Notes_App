@@ -35,9 +35,11 @@ class _SplashViewBodyState extends State<SplashViewBody>
   @override
   Widget build(BuildContext context) {
     return Column(
+      
       mainAxisAlignment: MainAxisAlignment.start,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        
         const SizedBox(height: 60),
         SizedBox(
           height: 300,
